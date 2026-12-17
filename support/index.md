@@ -9,6 +9,8 @@ layout: default
 
 **문의: dotme.diary@gmail.com**
 
+[English](en/)
+
 ---
 
 ## 자주 묻는 질문
